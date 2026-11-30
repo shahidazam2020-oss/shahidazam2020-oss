@@ -11,8 +11,6 @@
   <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-7C3AED?style=flat&labelColor=555555" alt="Always Learning">
 </div>
 
----
-</div>
 <div align="center">
   <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/header.svg"/>
 </div>

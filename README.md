@@ -41,7 +41,7 @@ I enjoy building complete software systems—from networking and operating syste
 <p align="center">
   <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/profile-header.svg" />
 </p>
----
+
 <!-- SOCIAL / PROFILE BADGES -->
 
 <div style="font-family: Arial, sans-serif !important; color: #222; width: 100%;">

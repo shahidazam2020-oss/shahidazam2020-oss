@@ -28,15 +28,6 @@
 **Specialization in Artificial Intelligence**
 
 **Institute of Management Sciences, Peshawar, Pakistan**
-
-<p align="center">
-<p align="center">
-  <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/profile-header.svg" />
-</p>
-
----
-
-
 I enjoy building complete software systems—from networking and operating system concepts to backend architecture, machine learning, and distributed systems.
 
 - 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
@@ -44,6 +35,13 @@ I enjoy building complete software systems—from networking and operating syste
 - 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
 - 📬 **Contact:** shahidazam2020@gmail.com
 - <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
+
+---
+
+<p align="center">
+<p align="center">
+  <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/profile-header.svg" />
+</p>
 
 ---
 <!-- SOCIAL / PROFILE BADGES -->

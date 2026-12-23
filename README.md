@@ -21,7 +21,6 @@
 
 ---
 # 👨‍💻 About Me
-
 ## Shahid Azam
 
 **MS Computer Science Student**
